@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tiremore-gwangyang.github.io/tstation-posco/sitemap.xml
